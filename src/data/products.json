@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Headphones",
+    "price": 1999,
+    "category": "Electronics",
+    "image": "/images/headphones.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Running Shoes",
+    "price": 2999,
+    "category": "Fashion",
+    "image": "/images/shoes.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Smart Watch",
+    "price": 4999,
+    "category": "Electronics",
+    "image": "/images/smart.webp"
+  }
+]
+
